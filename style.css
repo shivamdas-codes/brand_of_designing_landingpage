@@ -1,12 +1,316 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Helvetica Neue';
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html,
 body {
-    height: 100%;
-    width: 100%;
+  background-color: #0f0f1b;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 25px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* PROGRESS CARD */
+
+.progress-card {
+  grid-row: span 2;
+}
+
+.circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin: 30px auto;
+
+  background: conic-gradient(
+    #ff6b81 0deg,
+    #ff6b81 270deg,
+    #f1f1f1 270deg
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.inner-circle h1 {
+  font-size: 40px;
+}
+
+.progress-card h2 {
+  font-size: 55px;
+  margin-top: 20px;
+}
+
+.progress-card p {
+  color: gray;
+  margin-top: 10px;
+}
+
+.progress-card a {
+  display: inline-block;
+  margin-top: 30px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* TOP CARDS */
+
+.views-card h1,
+.users-card h1,
+.clients-card h1 {
+  font-size: 70px;
+}
+
+.views-card p,
+.users-card p,
+.clients-card p {
+  color: gray;
+  margin-top: 10px;
+}
+
+.red {
+  color: #ff6b81;
+  font-weight: 600;
+}
+
+.green {
+  color: #38c172;
+  font-weight: 600;
+}
+
+/* TEAM CARD */
+
+.team-card h2 {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.avatars {
+  display: flex;
+  margin-top: 30px;
+}
+
+.avatars img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-left: -10px;
+}
+
+.avatars img:first-child {
+  margin-left: 0;
+}
+
+/* HERO CARD */
+
+.hero-card {
+  grid-column: span 2;
+  grid-row: span 2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #ffeef2;
+}
+
+.hero-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.floating-card {
+  position: absolute;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.one {
+  top: 30px;
+  left: 30px;
+}
+
+.two {
+  bottom: 30px;
+  right: 30px;
+}
+
+/* AGENCY CARD */
+
+.agency-card {
+  background: #11111d;
+  color: white;
+}
+
+.agency-card h2 {
+  font-size: 40px;
+  line-height: 1.3;
+}
+
+.agency-images {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.agency-images img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* FONT CARD */
+
+.font-card h2 {
+  font-size: 35px;
+}
+
+.font-card p {
+  margin-top: 10px;
+  color: gray;
+}
+
+.colors {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.colors span {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+}
+
+.colors span:nth-child(1) {
+  background: #2f2f46;
+}
+
+.colors span:nth-child(2) {
+  background: #d9d9d0;
+}
+
+.colors span:nth-child(3) {
+  background: #ffb6c1;
+}
+
+.colors span:nth-child(4) {
+  background: #f2e9ea;
+}
+
+/* DESIGN CARD */
+
+.design-card {
+  grid-column: span 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.design-card h2 {
+  font-size: 40px;
+  max-width: 450px;
+}
+
+.design-card p {
+  margin-top: 15px;
+  color: gray;
+}
+
+.design-card button,
+.cubo-card button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 40px;
+  background: #11111d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.design-card img {
+  width: 220px;
+  border-radius: 20px;
+}
+
+/* CUBO CARD */
+
+.cubo-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.cubo-card h1 {
+  font-size: 70px;
+}
+
+.cubo-card p {
+  color: gray;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card,
+  .design-card {
+    grid-column: span 1;
+  }
 }
